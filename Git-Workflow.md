@@ -32,6 +32,7 @@ We use a Feature Branch workflow. This page is not an exhaustive reference page,
 # Tidy up your repo
 
   1. `git checkout master`
-  2. `git pull upstream`
+  2. `git pull`
   2. `git push origin --delete <branch>`
   2. `git fetch -p`
+  2. `git branch -D <branch>`
